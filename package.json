@@ -1,0 +1,18 @@
+{
+  "name": "demon-powersports-app",
+  "version": "1.0.0",
+  "description": "MC Update Application",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "demon-powersports-app"
+  },
+  "keywords": [
+    "demon"
+  ],
+  "author": "milkjs",
+  "license": "ISC"
+}
